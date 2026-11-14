@@ -1,4 +1,4 @@
-package io.github.kalyan_matha.payments_api;
+package io.github.kalyan_matha.paymentsapi;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
