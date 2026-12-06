@@ -5,7 +5,7 @@ A REST API for creating and retrieving payments, built with Java 21 and Spring B
 ## Tech stack
 
 - Java 21 (records for DTOs)
-- Spring Boot 3.x: Spring Web, Spring Data JPA, Validation, Actuator
+- Spring Boot 4.x: Spring Web, Spring Data JPA, Validation, Actuator
 - H2 in-memory database
 - JUnit 5, Mockito, AssertJ, MockMvc
 - Gradle
