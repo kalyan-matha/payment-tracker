@@ -1,5 +1,20 @@
 # Learning Notes
 
+## 2026-12-29 - Week 2: Switch application from H2 to PostgreSQL
+
+**Built:** 
+Switched the application to use PostgreSQL from H2
+
+**Problems**
+Application threw PostgreSQL driver not found when starting the application
+
+**Fix**
+Reload and restart the application
+
+**Learned:**
+Running SQL queries in PostgreSQL commandline prompt. Prompt changes from payments=# to payments-# if it waits for more input
+
+
 ## 2026-12-10 — Week 2: Docker + PostgreSQL
 
 **Built:** Installed Docker Desktop and ran PostgreSQL 17 in a container for local development.
