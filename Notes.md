@@ -1,5 +1,28 @@
 # Learning Notes
 
+## 2026-12-10 — Week 2: Docker + PostgreSQL
+
+**Built:** Installed Docker Desktop and ran PostgreSQL 17 in a container for local development.
+
+**Commands:**
+```bash
+docker --version
+docker run hello-world
+docker run --name payments-db -e POSTGRES_USER=payments -e POSTGRES_PASSWORD=payments -e POSTGRES_DB=payments -p 5432:5432 -v payments-data:/var/lib/postgresql/data -d postgres:17
+docker ps
+docker exec -it payments-db psql -U payments -d payments
+```
+
+**Problem:**
+None
+
+**Fix:**
+N/A
+
+**Learned:**
+- A named volume (`-v payments-data:...`) keeps the data when the container is removed
+- `docker start payments-db` restarts the existing container; no need to run `docker run` again
+
 ## 2026-11-05 — Validation & exception handling
 - **Built:** Bean Validation on CreatePaymentRequest; @RestControllerAdvice with ProblemDetail responses
 - **Broke:** GET /payments/9999 returned 500 — "9999" isn't a valid UUID, so MethodArgumentTypeMismatchException fell through to the catch-all handler
