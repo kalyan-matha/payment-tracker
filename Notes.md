@@ -1,5 +1,19 @@
 # Learning Notes
 
+## 2026-12-30 - Week 2: Containerized the App
+
+**Built:**
+Containerized the App using Dockerfile and ran it successfully
+
+**Problems:**
+None
+
+**Fix:**
+N/A
+
+**Learned:**
+Learned containerizing the App, connecting to PostgreSQL running on another container
+
 ## 2026-12-29 - Week 2: Switch application from H2 to PostgreSQL
 
 **Built:** 
